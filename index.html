@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intro to Cybersecurity — Course Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <main class="wrap">
+
+    <!-- ===== HERO CONSOLE ===== -->
+    <section class="console" aria-label="Course intro">
+      <div class="console__bar">
+        <span class="console__dot console__dot--r"></span>
+        <span class="console__dot"></span>
+        <span class="console__dot"></span>
+        <span class="console__path">student@lab — mission control</span>
+      </div>
+      <div class="console__body">
+        <p class="prompt"><span id="typed"></span><span class="cursor" aria-hidden="true">&nbsp;</span></p>
+        <h1 class="title">Intro to <span class="accent">Cybersecurity</span></h1>
+        <p class="tagline">Sixteen missions. One lab. Learn to break in — and to keep everyone else out.</p>
+        <div class="meta-row">
+          <span class="chip">16 sessions</span>
+          <span class="chip">4 units</span>
+          <span class="chip">Credit / No-Credit</span>
+          <span class="chip chip--live">Hands-on lab</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== UNITS ===== -->
+    <p class="eyebrow">The mission path</p>
+    <h2 class="section">Four units, start to finish</h2>
+
+    <div class="grid">
+
+      <article class="card">
+        <span class="card__num">Unit 01</span>
+        <h3 class="card__title">Foundations</h3>
+        <ul class="card__sessions">
+          <li><span class="s">01</span> The Cybersecurity Landscape</li>
+          <li><span class="s">02</span> How the Internet Works</li>
+          <li><span class="s">03</span> Linux Basics</li>
+          <li><span class="s">04</span> Digital Footprint &amp; OSINT</li>
+        </ul>
+        <!-- TEACHER: replace # with the Canvas Unit 1 module URL -->
+        <a class="card__cta" href="#">Enter Unit 1 &rarr;</a>
+      </article>
+
+      <article class="card">
+        <span class="card__num">Unit 02</span>
+        <h3 class="card__title">Attack Mindset</h3>
+        <ul class="card__sessions">
+          <li><span class="s">05</span> Social Engineering &amp; Phishing</li>
+          <li><span class="s">06</span> Password Security &amp; Cracking</li>
+          <li><span class="s">07</span> Web Vulnerabilities</li>
+          <li><span class="s">08</span> CTF Day #1</li>
+        </ul>
+        <!-- TEACHER: replace # with the Canvas Unit 2 module URL -->
+        <a class="card__cta" href="#">Enter Unit 2 &rarr;</a>
+      </article>
+
+      <article class="card">
+        <span class="card__num">Unit 03</span>
+        <h3 class="card__title">Defender Mindset</h3>
+        <ul class="card__sessions">
+          <li><span class="s">09</span> Packet Analysis</li>
+          <li><span class="s">10</span> Malware Analysis</li>
+          <li><span class="s">11</span> Incident Response Tabletop</li>
+          <li><span class="s">12</span> Hardening + Red vs Blue</li>
+        </ul>
+        <!-- TEACHER: replace # with the Canvas Unit 3 module URL -->
+        <a class="card__cta" href="#">Enter Unit 3 &rarr;</a>
+      </article>
+
+      <article class="card">
+        <span class="card__num">Unit 04</span>
+        <h3 class="card__title">Ethics, Careers &amp; Capstone</h3>
+        <ul class="card__sessions">
+          <li><span class="s">13</span> Ethics &amp; Cyber Law</li>
+          <li><span class="s">14</span> Careers in Cybersecurity</li>
+          <li><span class="s">15</span> Final CTF Competition</li>
+          <li><span class="s">16</span> Showcase &amp; Reflection</li>
+        </ul>
+        <!-- TEACHER: replace # with the Canvas Unit 4 module URL -->
+        <a class="card__cta" href="#">Enter Unit 4 &rarr;</a>
+      </article>
+
+    </div>
+
+    <footer class="foot">
+      <span class="mono">~/cyber-course</span>
+      <span>Lab tools, scoreboards, and downloads live here. Lessons live in Canvas.</span>
+    </footer>
+
+  </main>
+
+  <!-- Typing effect for the hero prompt. GitHub Pages allows JS (Canvas does not).
+       Respects reduced-motion: shows the full line instantly if motion is off. -->
+  <script>
+    (function () {
+      var el = document.getElementById("typed");
+      var line = "./start --mode=explore";
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reduce) { el.textContent = line; return; }
+      var i = 0;
+      (function type() {
+        if (i <= line.length) { el.textContent = line.slice(0, i++); setTimeout(type, 55); }
+      })();
+    })();
+  </script>
+</body>
+</html>
