@@ -78,7 +78,7 @@ a:hover { text-decoration: underline; }
   color: var(--cyan);
   margin: 0 0 1.25rem;
 }
-.prompt::before { content: "~/cyber-course $ "; color: var(--muted); }
+.prompt::before { content: "~/exploring-cybersecurity $ "; color: var(--muted); }
 .cursor { display: inline-block; width: 0.6ch; background: var(--cyan); animation: blink 1.1s step-end infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 
